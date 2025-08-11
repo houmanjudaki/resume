@@ -18,7 +18,7 @@ export default function Page() {
                 <h2 className="title">DevOps Engineer</h2>
                 <div className="badges">
                   <span className="badge">Kubernetes</span>
-                  <span className="badge">OpenStack</span>
+                  <span className="badge">AWS</span>
                   <span className="badge">CI/CD</span>
                 </div>
               </div>
@@ -109,12 +109,13 @@ export default function Page() {
                 <h4>Infrastructure & Cloud</h4>
               </div>
               <div className="skill-tags">
-                <span className="skill-tag">Kubernetes (RKE)</span>
+                <span className="skill-tag">AWS</span>
                 <span className="skill-tag">OpenStack</span>
+                <span className="skill-tag">Kubernetes</span>
+                <span className="skill-tag">Helm</span>
                 <span className="skill-tag">Terraform</span>
                 <span className="skill-tag">Ansible</span>
                 <span className="skill-tag">Docker</span>
-                <span className="skill-tag">Helm</span>
               </div>
             </div>
             <div className="skill-category">
@@ -133,7 +134,7 @@ export default function Page() {
             <div className="skill-category">
               <div className="skill-header">
                 <i className="fa fa-chart-line"></i>
-                <h4>Monitoring & Logging</h4>
+                <h4>Observability</h4>
               </div>
               <div className="skill-tags">
                 <span className="skill-tag">Prometheus</span>
@@ -141,6 +142,8 @@ export default function Page() {
                 <span className="skill-tag">Zabbix</span>
                 <span className="skill-tag">ELK Stack</span>
                 <span className="skill-tag">Loki</span>
+                <span className="skill-tag">Tempo</span>
+                <span className="skill-tag">Mimir</span>
               </div>
             </div>
             <div className="skill-category">
@@ -162,11 +165,13 @@ export default function Page() {
                 <h4>Databases & Services</h4>
               </div>
               <div className="skill-tags">
-                <span className="skill-tag">Redis</span>
-                <span className="skill-tag">MySQL</span>
-                <span className="skill-tag">Oracle WebLogic</span>
                 <span className="skill-tag">Kafka</span>
+                <span className="skill-tag">Redis</span>
                 <span className="skill-tag">Keycloak</span>
+                <span className="skill-tag">Jira</span>
+                <span className="skill-tag">MySQL</span>
+                <span className="skill-tag">Postgresql</span>
+                <span className="skill-tag">Oracle WebLogic</span>
               </div>
             </div>
             <div className="skill-category">
@@ -178,7 +183,6 @@ export default function Page() {
                 <span className="skill-tag">Bash</span>
                 <span className="skill-tag">Python</span>
                 <span className="skill-tag">Java</span>
-                <span className="skill-tag">Ansible</span>
               </div>
             </div>
           </div>
